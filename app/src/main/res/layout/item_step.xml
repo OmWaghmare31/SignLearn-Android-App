@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="8dp">
+
+    <TextView
+        android:id="@+id/step_number"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="@color/brand_container"
+        android:gravity="center"
+        android:importantForAccessibility="no"
+        android:textColor="@color/brand"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/step_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:paddingTop="2dp"
+        android:textColor="@color/ink"
+        android:textSize="15sp"
+        android:lineSpacingExtra="2sp" />
+</LinearLayout>

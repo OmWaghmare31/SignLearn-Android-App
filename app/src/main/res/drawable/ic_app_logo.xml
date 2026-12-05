@@ -1,0 +1,22 @@
+<!-- Sign Learn brand emblem: a raised signing hand with motion arcs inside a rounded indigo badge. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M26,0 H70 A26,26 0 0 1 96,26 V70 A26,26 0 0 1 70,96 H26 A26,26 0 0 1 0,70 V26 A26,26 0 0 1 26,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="96" android:endY="96">
+                <item android:offset="0" android:color="#4F46E5"/>
+                <item android:offset="1" android:color="#1E293B"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <group android:scaleX="0.86" android:scaleY="0.86" android:translateX="1.56" android:translateY="8.44">
+        <path android:fillColor="@android:color/white" android:pathData="M30.5,52 V27.5 a4,4 0 0 1 8,0 V52 Z"/>
+        <path android:fillColor="@android:color/white" android:pathData="M40,50 V21 a4,4 0 0 1 8,0 V50 Z"/>
+        <path android:fillColor="@android:color/white" android:pathData="M49.5,50 V24 a4,4 0 0 1 8,0 V50 Z"/>
+        <path android:fillColor="@android:color/white" android:pathData="M59,52 V32 a3.6,3.6 0 0 1 7.2,0 V52 Z"/>
+        <path android:fillColor="@android:color/white" android:pathData="M30.5,46 H66.2 V60 a17,17 0 0 1 -17,17 H45 a14.5,14.5 0 0 1 -12.3,-6.8 L22.6,55.5 a4.3,4.3 0 0 1 7.3,-4.6 Z"/>
+        <path android:strokeColor="#E05A47" android:strokeWidth="3.6" android:strokeLineCap="round" android:pathData="M70,24 a14,14 0 0 1 8.5,11"/>
+        <path android:strokeColor="#E05A47" android:strokeWidth="3.6" android:strokeLineCap="round" android:pathData="M72.5,14 a24,24 0 0 1 14,19"/>
+    </group>
+</vector>

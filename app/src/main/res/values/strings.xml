@@ -1,0 +1,152 @@
+<resources>
+    <string name="app_name">Sign Learn</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="log_out">Log out</string>
+
+    <!-- Welcome -->
+    <string name="welcome_kicker">Learn Indian Sign Language</string>
+    <string name="welcome_title">Small signs.\nBig connections.</string>
+    <string name="welcome_body">Learn ISL numbers, the alphabet, everyday signs and short sentences from real photos and looping videos, then test yourself with level quizzes.</string>
+    <string name="welcome_features_title">What you\'ll learn</string>
+    <string name="welcome_feature_photos">Numbers 1–10 and A–Z with clear hand photos</string>
+    <string name="welcome_feature_videos">27 everyday signs and 8 sentences on video</string>
+    <string name="welcome_feature_quizzes">Quizzes that unlock as you learn</string>
+    <string name="welcome_stat_levels">4 levels</string>
+    <string name="welcome_stat_lessons">71 lessons</string>
+    <string name="welcome_stat_offline">Offline</string>
+    <string name="create_account">Create account</string>
+    <string name="create_your_account">Create your account</string>
+    <string name="have_account">I already have an account</string>
+    <string name="welcome_footnote">Your progress is saved privately on this device.</string>
+
+    <!-- Auth -->
+    <string name="register_title">Let\'s get started</string>
+    <string name="register_body">Create a local account to save your lessons and quiz scores.</string>
+    <string name="first_name">First name</string>
+    <string name="last_name">Last name</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="password_helper">At least 8 characters</string>
+    <string name="creating_account">Creating account…</string>
+    <string name="already_registered">Already registered? Sign in</string>
+    <string name="sign_in">Sign in</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_body">Your next lesson is right where you left it.</string>
+    <string name="new_here">New to Sign Learn? Create an account</string>
+    <string name="error_required">Required</string>
+    <string name="error_password_short">Use at least 8 characters</string>
+    <string name="error_password_match">Passwords don\'t match</string>
+    <string name="error_username_taken">That username is already in use, or the account could not be saved.</string>
+    <string name="error_login">That username and password don\'t match. Try again.</string>
+    <string name="error_login_empty">Enter your username and password.</string>
+    <string name="account_created">Account created — sign in to continue.</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hi, %1$s!</string>
+    <string name="home_subtitle">Ready for a little more ISL today?</string>
+    <string name="lessons_complete_of">%1$d of %2$d lessons complete</string>
+    <string name="percent">%1$d%%</string>
+    <string name="continue_with">Continue · %1$s · %2$s</string>
+    <string name="start_learning">Start learning · Numbers · 1</string>
+    <string name="all_lessons_done">All lessons done — view progress</string>
+    <string name="learning_path">Your learning path</string>
+    <string name="learning_path_body">Finish every lesson in a level to unlock its quiz.</string>
+    <string name="more">More</string>
+    <string name="action_progress">Progress</string>
+    <string name="action_about">About</string>
+    <string name="level_kicker">Level %1$02d</string>
+    <string name="count_of">%1$d/%2$d</string>
+    <string name="status_not_started">Not started</string>
+    <string name="status_left">%1$d left to unlock the quiz</string>
+    <string name="status_quiz_ready">Quiz unlocked</string>
+    <string name="status_quiz_best">Best quiz score %1$d/%2$d</string>
+    <string name="logout_title">Log out?</string>
+    <string name="logout_body">Your progress stays saved on this device.</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Level -->
+    <string name="lessons">Lessons</string>
+    <string name="level_quiz">Level quiz</string>
+    <string name="quiz_ready_body">%1$d questions · test what you\'ve learned</string>
+    <string name="quiz_best_body">%1$d questions · best score %2$d/%3$d</string>
+    <string name="quiz_locked_body">Complete %1$d more lessons to unlock</string>
+    <string name="start_quiz">Start quiz</string>
+    <string name="locked">Locked</string>
+
+    <!-- Lesson -->
+    <string name="lesson_step">Lesson %1$d of %2$d</string>
+    <string name="completed">Completed</string>
+    <string name="mark_complete">Mark complete</string>
+    <string name="previous">Previous lesson</string>
+    <string name="next">Next lesson</string>
+    <string name="saved_progress">Saved: %1$s</string>
+    <string name="level_complete_unlocked">Level complete — quiz unlocked!</string>
+    <string name="video_play">Play</string>
+    <string name="video_pause">Pause</string>
+    <string name="video_replay">Replay</string>
+    <string name="video_slow">Half speed</string>
+    <string name="video_error">This video couldn\'t be played.</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">%1$s quiz</string>
+    <string name="question_of">Question %1$d of %2$d</string>
+    <string name="correct_so_far">%1$d correct</string>
+    <string name="clue">Clue</string>
+    <string name="clue_art_desc">Clue illustration</string>
+    <string name="check_answer">Check answer</string>
+    <string name="next_question">Next question</string>
+    <string name="see_results">See results</string>
+    <string name="feedback_correct">Correct — nice recall!</string>
+    <string name="feedback_wrong">Not quite. The answer is “%1$s”.</string>
+    <string name="leave_quiz_title">Leave the quiz?</string>
+    <string name="leave_quiz_body">Answers from this attempt won\'t be saved.</string>
+    <string name="leave">Leave</string>
+    <string name="keep_going">Keep going</string>
+    <string name="option_desc">Option %1$s: %2$s</string>
+
+    <!-- Result -->
+    <string name="quiz_results">Quiz results</string>
+    <string name="result_perfect">Perfect score!</string>
+    <string name="result_perfect_body">Every answer right. You\'ve really got this level.</string>
+    <string name="result_great">Great work!</string>
+    <string name="result_great_body">Strong recall. Revisit a few lessons and you\'ll ace it next time.</string>
+    <string name="result_good">Good effort</string>
+    <string name="result_good_body">You\'re getting there. Revisit the lessons you missed and try again.</string>
+    <string name="result_start">Every signer starts here</string>
+    <string name="result_start_body">Go through the lessons once more, then give it another go.</string>
+    <string name="stat_correct">Correct</string>
+    <string name="stat_missed">Missed</string>
+    <string name="stat_best">Best</string>
+    <string name="retry_quiz">Try again</string>
+    <string name="back_to_lessons">Back to lessons</string>
+    <string name="back_home">Home</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Learning progress</string>
+    <string name="progress_levels">Levels</string>
+    <string name="progress_quiz_history">Quiz history</string>
+    <string name="progress_quiz_empty">Finish a level and take its quiz — your scores will show up here.</string>
+    <string name="progress_no_quiz">Quiz not taken yet</string>
+    <string name="progress_legacy">Saved from the earlier course</string>
+    <string name="progress_legacy_body">These completion records were kept when the lesson collection changed. They don\'t count toward the current levels.</string>
+
+    <!-- About -->
+    <string name="about_title">About Sign Learn</string>
+    <string name="about_headline">Bridging communication gaps</string>
+    <string name="about_body">An offline-first beginner companion for Indian Sign Language, designed to support inclusive communication.</string>
+    <string name="about_media_title">About the demonstrations</string>
+    <string name="about_media_body">Numbers and letters are taught with clear sign photos and step-by-step hand positions. Everyday signs and sentences play short looping video clips that you can slow down. Signs can vary by region and context, so practise with a fluent signer whenever you can.</string>
+    <string name="about_tech_title">Private by design</string>
+    <string name="about_tech_body">Native Android · Java · XML · SQLite. Accounts are protected with salted PBKDF2 hashes, and everything stays on this device.</string>
+    <string name="about_made_by">Made by Om Waghmare</string>
+    <string name="about_credits_body">Design and development: Om Waghmare\nSign photos and video clips: prepared and cropped for Sign Learn from ISL reference material supplied for the project\nBuilt with: Android SDK, Java, XML, Material Components and SQLite</string>
+    <string name="about_version">Sign Learn · version %1$s</string>
+    <string name="visual_number">Hand sign for the number %1$s</string>
+    <string name="visual_letter">Photo of the ISL sign for the letter %1$s</string>
+    <string name="visual_letter_card">Letter %1$s</string>
+    <string name="visual_motion">Video demonstration of the sign for %1$s</string>
+    <string name="visual_quiz">Sign to identify</string>
+</resources>

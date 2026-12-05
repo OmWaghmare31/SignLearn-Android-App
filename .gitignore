@@ -1,0 +1,45 @@
+# Gradle and build outputs
+.gradle/
+.gradle-home/
+/build/
+**/build/
+/captures/
+/.externalNativeBuild/
+/.cxx/
+.kotlin/
+
+# Built packages and signing keys
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+output-metadata.json
+
+# Local machine configuration
+local.properties
+local.properties.*
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.navigation/
+
+# Claude Code local files
+.claude/
+
+# JVM crash dumps, logs and temporary files
+hs_err_pid*.log
+replay_pid*.log
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
